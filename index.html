@@ -1,117 +1,294 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jay Sorathiya — Credit Risk, Structured Finance and Risk Analytics.">
-  <title>Jay Sorathiya | Credit Risk • Structured Finance • Risk Analytics</title>
+  <title>Jay Sorathiya | CLO Compliance Modeller &amp; Structured Credit</title>
+  <meta name="description" content="Jay Sorathiya, CLO Compliance Modeller with 5+ years in debt capital structure analytics and structured credit. Python, Moody's CLO Manager, FRM Level I. Seeking Financial Engineering and Quantitative Risk roles.">
+  <meta name="theme-color" content="#0e1113">
+  <meta property="og:title" content="Jay Sorathiya | CLO Compliance Modeller &amp; Structured Credit">
+  <meta property="og:description" content="5+ years across debt capital structure analytics and CLO compliance modelling. Python. FRM Level I.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/jay.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1113'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' text-anchor='middle' fill='%232dd4bf'%3EJS%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header">
-  <nav class="nav container">
-    <a class="brand" href="index.html"><span class="brand-mark">JS</span><span>JAY SORATHIYA</span></a>
-    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
-    <div class="nav-links">
-      <a href="#about">About</a><a href="#experience">Experience</a><a href="#risk-lab">Risk Lab</a>
-      <a href="#writing">Writing</a><a href="resume.html">Resume</a><a href="#contact">Contact</a>
-    </div>
-  </nav>
-</header>
+  <a class="skip" href="#main">Skip to content</a>
 
-<main>
-<section class="hero container">
-  <div class="hero-copy">
-    <p class="eyebrow">FINANCE × RISK × DATA</p>
-    <h1>Credit Risk &amp;<br><span>Structured Finance</span> Analytics</h1>
-    <p class="hero-text">I work at the intersection of structured finance, credit risk and financial data, building practical risk analytics with Python, SQL and financial reasoning.</p>
-    <div class="actions">
-      <a class="btn primary" href="#risk-lab">Explore Risk Lab →</a>
-      <a class="btn secondary" href="resume.html">View Resume</a>
+  <header class="nav" id="nav">
+    <a class="logo" href="#top" aria-label="Jay Sorathiya, home"><span>JS</span></a>
+    <nav aria-label="Primary">
+      <ul id="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#project">Project</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#credentials">Credentials</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button id="themeToggle" class="icon-btn" aria-label="Switch colour theme" title="Switch theme">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button id="menuToggle" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
-    <div class="proof-row"><span>Structured Finance</span><span>Credit Risk</span><span>Python / SQL</span><span>FRM</span></div>
-  </div>
-  <aside class="hero-card">
-    <div class="terminal-top"><span>RISK_PROFILE</span><span>01</span></div>
-    <div class="terminal-body">
-      <div><small>FOCUS</small><strong>Credit Risk</strong></div>
-      <div><small>DOMAIN</small><strong>CLO / Structured Credit</strong></div>
-      <div><small>BUILDING</small><strong>Model Risk + Stress Testing</strong></div>
-      <div><small>TOOLS</small><strong>Python · SQL · Excel</strong></div>
-    </div>
-  </aside>
-</section>
+  </header>
 
-<section id="about" class="section container">
-  <div class="section-label">01 / ABOUT</div>
-  <div class="two-col">
-    <div><h2>Finance first.<br>Technology as leverage.</h2></div>
-    <div class="copy">
-      <p>I am a finance professional working at the intersection of structured finance, credit risk and financial data.</p>
-      <p>My background spans financial-data research, fixed income, debt instruments, capital structures, SEC filings and data-quality processes. I currently work in CLO compliance modelling at ICRA Analytics, working with deal data and Python-based internal tools supporting structured-finance workflows.</p>
-      <p>Alongside my professional work, I am building deeper expertise in credit risk, stress testing and model risk validation through independent analytical projects using Python, SQL, Excel and Power BI.</p>
-      <div class="focus-grid">
-        <span>Credit Risk</span><span>Structured Finance</span><span>CLO Analytics</span><span>Model Risk</span>
-        <span>Stress Testing</span><span>Fixed Income</span><span>Python &amp; SQL</span><span>Risk Analytics</span>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="dot"></span> Open to roles &middot; Financial Engineering &amp; Quantitative Risk</p>
+          <h1 class="reveal">Jay <span class="accent">Sorathiya</span></h1>
+          <p class="role reveal">CLO Compliance Modeller <i>|</i> Financial Engineering &amp; Structured Credit <i>|</i> FRM Level I</p>
+          <p class="lede reveal">I turn structured credit rules into tested, repeatable code. Five years across debt capital structure analytics and Python-based CLO compliance modelling, with 98&ndash;99% accuracy and 100% SLA compliance.</p>
+          <div class="cta-row reveal">
+            <a class="btn primary" href="resume.pdf" download="Jay_Sorathiya_Resume.pdf">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg>
+              Download Resume
+            </a>
+            <a class="btn" href="https://www.linkedin.com/in/jay-sorathiya/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="https://github.com/JAYS92" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn ghost" href="mailto:jaysorathiya107@gmail.com">Email</a>
+          </div>
+          <ul class="role-tags reveal" aria-label="Target roles">
+            <li>Model Risk Validation</li>
+            <li>Credit Risk &amp; Stress Testing</li>
+            <li>Structured Credit</li>
+          </ul>
+          <p class="loc reveal">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            Navi Mumbai, Maharashtra, India          </p>
+        </div>
+        <figure class="portrait reveal">
+          <div class="frame">
+            <img src="assets/jay.jpg" width="720" height="720" fetchpriority="high" decoding="async" alt="Portrait of Jay Sorathiya in a navy blazer and white shirt">
+          </div>
+          <figcaption class="chip chip-a"><b>FRM</b> Level I cleared</figcaption>
+          <figcaption class="chip chip-b"><b>Python</b> &middot; Git &middot; Jenkins</figcaption>
+        </figure>
       </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" aria-label="Highlights">
+      <div class="wrap stat-grid">
+        <div class="stat reveal"><strong data-count="5" data-suffix="+">5+</strong><span>Years in structured credit &amp; debt analytics</span></div>
+        <div class="stat reveal"><strong data-count="100" data-suffix="%">100%</strong><span>SLA compliance across all reporting deadlines</span></div>
+        <div class="stat reveal"><strong>98&ndash;99%</strong><span>Accuracy on regulatory filing extraction</span></div>
+        <div class="stat reveal"><strong>15&ndash;20%</strong><span>Above production targets</span></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap two-col">
+        <div>
+          <p class="kicker reveal">About</p>
+          <h2 class="reveal">Structured credit depth, <span class="accent">code-first</span> execution.</h2>
+        </div>
+        <div class="prose reveal">
+          <p>I'm a CLO modeller who started in debt capital structure analytics at Morningstar, validating instrument terms, covenants and redemption structures across thousands of fixed income and structured finance instruments.</p>
+          <p>Today I'm the dedicated Python modeller for CLO compliance testing at ICRA Analytics, building and validating coverage, collateral quality and concentration limit tests on Moody's CLO Manager, with Git for version control and Jenkins for controlled deployment.</p>
+          <p>I'm now moving toward <b>Financial Engineering and Quantitative Risk</b> roles, where structured credit knowledge meets programmatic modelling. I'm also strengthening that foundation through the FRM programme and a hands-on risk engine I'm building in public.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section alt" id="experience">
+      <div class="wrap">
+        <p class="kicker reveal">Experience</p>
+        <h2 class="reveal">Where I've <span class="accent">built</span> things.</h2>
+
+        <ol class="timeline">
+          <li class="job reveal">
+            <div class="job-head">
+              <div>
+                <h3>Lead Associate, CLO Compliance Modelling</h3>
+                <p class="org">ICRA Analytics &middot; Navi Mumbai</p>
+              </div>
+              <span class="when now">May 2026 &ndash; Present</span>
+            </div>
+            <ul>
+              <li>Model all three CLO compliance test categories (coverage, collateral quality and concentration limits) in Python on the Moody's CLO Manager platform, as the team's dedicated Python modeller for compliance testing.</li>
+              <li>Build and update CLO deal models on demand, including new deal onboarding and amendments for resets and refinancings, delivering within client SLAs despite variable deal volumes.</li>
+              <li>Maintain model code in Git and deploy finalised models to production through Jenkins-managed workflows.</li>
+              <li>Bridge traditional structured credit modelling with an automation-driven approach, cutting manual test-run effort and making compliance checks repeatable across deals.</li>
+            </ul>
+            <p class="tags"><span>Python</span><span>Moody's CLO Manager</span><span>Git</span><span>Jenkins</span></p>
+          </li>
+
+          <li class="job reveal">
+            <div class="job-head">
+              <div>
+                <h3>Senior Data Analyst</h3>
+                <p class="org">Morningstar Inc. &middot; Navi Mumbai</p>
+              </div>
+              <span class="when">Feb 2026 &ndash; May 2026</span>
+            </div>
+            <ul>
+              <li>Promoted from Data Analyst in recognition of consistent accuracy and performance in debt capital structure analytics.</li>
+            </ul>
+          </li>
+
+          <li class="job reveal">
+            <div class="job-head">
+              <div>
+                <h3>Data Analyst</h3>
+                <p class="org">Morningstar Inc. &middot; Navi Mumbai</p>
+              </div>
+              <span class="when">Sep 2021 &ndash; Feb 2026</span>
+            </div>
+            <ul>
+              <li>Maintained and validated debt capital structure datasets across thousands of fixed income and structured finance instruments, with 100% SLA compliance on all reporting deadlines.</li>
+              <li>Tracked lifecycle changes to instrument terms, covenants and redemption structures to protect data integrity and timely client reporting.</li>
+              <li>Analysed regulatory filings (8-K, 10-K, 6-K, 424B2, FWP) with 98&ndash;99% extraction accuracy while beating production targets by 15&ndash;20%.</li>
+              <li>Supported the Private Equity vertical during a two-month cross-functional swing, processing 100+ companies.</li>
+              <li>Recognised with multiple Spot Awards and <b>Star of the Quarter (Q1 2025)</b> for innovation, accuracy and quality.</li>
+            </ul>
+            <p class="tags"><span>Fixed income</span><span>Structured finance</span><span>Covenants</span><span>SEC filings</span></p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECT -->
+    <section class="section" id="project">
+      <div class="wrap">
+        <p class="kicker reveal">Project</p>
+        <h2 class="reveal">Currently <span class="accent">building</span>.</h2>
+
+        <article class="project reveal">
+          <div class="project-top">
+            <span class="status"><span class="pulse"></span> In progress &middot; Sprint 1 of 6</span>
+            <span class="lang">Python</span>
+          </div>
+          <h3>Credit Portfolio Risk Metrics &amp; Stress Testing Engine</h3>
+          <p>A modular Python engine, built sprint by sprint, that takes a single YAML config and produces portfolio risk metrics, a model backtest and stress scenario results. The goal is a clean, validation-minded codebase that shows how I think about model risk.</p>
+
+          <div class="pipeline" role="list" aria-label="Planned architecture">
+            <span role="listitem" class="step done">Config &amp; loader</span>
+            <span role="listitem" class="step done">GBM data layer</span>
+            <span role="listitem" class="step">Portfolio layer</span>
+            <span role="listitem" class="step">VaR &amp; CVaR</span>
+            <span role="listitem" class="step">Kupiec backtest</span>
+            <span role="listitem" class="step">Stress scenarios</span>
+            <span role="listitem" class="step">Reporting</span>
+          </div>
+
+          <ul class="feature-list">
+            <li><b>Config-driven:</b> one validated YAML file as the single source of truth for tickers, weights, notional and confidence level.</li>
+            <li><b>Three VaR methods (planned):</b> Historical, Parametric and Monte Carlo, with CVaR alongside.</li>
+            <li><b>Validation built in (planned):</b> Kupiec backtest to test VaR model coverage.</li>
+            <li><b>Synthetic data by design:</b> GBM-simulated prices, kept separate from the Monte Carlo VaR simulation.</li>
+          </ul>
+          <div class="project-links">
+            <a class="btn small" href="https://github.com/JAYS92" target="_blank" rel="noopener">View on GitHub</a>
+            <span class="note">Work in progress. Results will be published as each sprint ships.</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section alt" id="skills">
+      <div class="wrap">
+        <p class="kicker reveal">Skills</p>
+        <h2 class="reveal">Toolkit.</h2>
+        <div class="skill-grid">
+          <div class="skill-card reveal">
+            <h3>Structured credit</h3>
+            <ul class="pills">
+              <li>CLO compliance testing</li>
+              <li>Coverage tests</li>
+              <li>Collateral quality tests</li>
+              <li>Concentration limits</li>
+              <li>Deal onboarding &amp; amendments</li>
+              <li>Resets &amp; refinancings</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Modelling &amp; engineering</h3>
+            <ul class="pills">
+              <li>Python (modelling)</li>
+              <li>Git</li>
+              <li>Jenkins CI/CD</li>
+              <li>SQL</li>
+              <li>Moody's CLO Manager</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Analytics &amp; reporting</h3>
+            <ul class="pills">
+              <li>Excel</li>
+              <li>Power BI</li>
+              <li>Debt capital structure analytics</li>
+              <li>Regulatory filing analysis</li>
+              <li>Value at Risk</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREDENTIALS -->
+    <section class="section" id="credentials">
+      <div class="wrap">
+        <p class="kicker reveal">Credentials</p>
+        <h2 class="reveal">Education &amp; <span class="accent">certification</span>.</h2>
+        <div class="cred-grid">
+          <div class="cred reveal">
+            <span class="badge">2025</span>
+            <h3>Financial Risk Manager (FRM&reg;)</h3>
+            <p>Level I cleared</p>
+          </div>
+          <div class="cred reveal">
+            <span class="badge">2020</span>
+            <h3>MBA, Finance</h3>
+            <p>Gujarat Technological University &middot; CGPA 7.63</p>
+          </div>
+          <div class="cred reveal">
+            <span class="badge">2018</span>
+            <h3>BBA, Finance</h3>
+            <p>Veer Narmad South Gujarat University &middot; CGPA 6.81</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="wrap contact-box reveal">
+        <p class="kicker">Contact</p>
+        <h2>Let's talk <span class="accent">risk &amp; structured credit</span>.</h2>
+        <p class="contact-copy">Hiring for financial engineering, model risk or quantitative risk? I'd like to hear about it.</p>
+        <div class="cta-row center">
+          <a class="btn primary" href="mailto:jaysorathiya107@gmail.com">jaysorathiya107@gmail.com</a>
+          <a class="btn" href="https://www.linkedin.com/in/jay-sorathiya/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/JAYS92" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn ghost" href="resume.pdf" download="Jay_Sorathiya_Resume.pdf">Resume (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot">
+      <p>&copy; <span id="year">2026</span> Jay Sorathiya &middot; Navi Mumbai, India</p>
+      <p><a href="https://github.com/JAYS92/jay-sorathiya-github-pages-v1" target="_blank" rel="noopener">Site source</a></p>
     </div>
-  </div>
-</section>
+  </footer>
 
-<section id="experience" class="section section-alt">
-<div class="container">
-  <div class="section-label">02 / EXPERIENCE</div>
-  <div class="timeline">
-    <article class="timeline-item">
-      <div class="date">MAY 2026 — PRESENT</div>
-      <div><h3>Lead Associate — CLO Compliance Modelling</h3><p class="company">ICRA Analytics</p>
-      <p>Structured-finance workflow involving deal data, onboarding/amendments and Python-based internal tooling.</p>
-      <div class="tags"><span>Structured Finance</span><span>CLO</span><span>Python</span><span>Deal Data</span></div></div>
-    </article>
-    <article class="timeline-item">
-      <div class="date">SEP 2021 — MAY 2026</div>
-      <div><h3>Senior Data Analyst / Data Analyst</h3><p class="company">Morningstar</p>
-      <p>Financial-data research across debt capital structures, fixed-income instruments, SEC filings, lifecycle events and data-quality processes.</p>
-      <div class="tags"><span>Fixed Income</span><span>Debt Data</span><span>SEC Filings</span><span>Data Quality</span></div></div>
-    </article>
-  </div>
-</div>
-</section>
-
-<section id="risk-lab" class="section container">
-  <div class="section-label">03 / RISK LAB</div>
-  <div class="section-head"><div><h2>Proof, not promises.</h2><p>Independent projects designed to demonstrate financial reasoning, analytical implementation and risk interpretation.</p></div><span class="status">BUILDING / V1</span></div>
-  <div class="project-grid">
-    <article class="project featured"><div class="project-num">01</div><p class="kicker">CREDIT RISK · PYTHON / PANDAS / SQL</p><h3>Credit Rating Migration Engine</h3><p>Analyze rating transitions, upgrade/downgrade rates, default migration and transition matrices across a credit portfolio.</p><div class="project-links"><a href="projects/rating-migration/index.html">Case Study →</a><a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noreferrer">GitHub →</a></div></article>
-    <article class="project"><div class="project-num">02</div><p class="kicker">STRESS TESTING · PYTHON</p><h3>Credit Portfolio Stress Testing</h3><p>Base, moderate and severe scenarios using PD, LGD and EAD to estimate stressed expected loss.</p><span class="coming">COMING NEXT</span></article>
-    <article class="project"><div class="project-num">03</div><p class="kicker">MODEL RISK · PYTHON / STATISTICS</p><h3>PD Model Validation Framework</h3><p>Discrimination, calibration, stability, PSI, backtesting and validation documentation for a simple PD model.</p><span class="coming">PLANNED</span></article>
-    <article class="project"><div class="project-num">04</div><p class="kicker">STRUCTURED CREDIT · PYTHON / EXCEL</p><h3>CLO Analytics Lab</h3><p>Educational CLO cash-flow and waterfall model with defaults, recoveries, tranche structure and OC/IC scenarios.</p><span class="coming">PLANNED</span></article>
-  </div>
-</section>
-
-<section id="writing" class="section section-alt">
-<div class="container">
-  <div class="section-label">04 / WRITING</div>
-  <div class="writing-grid">
-    <article><span>01</span><h3>Why I am specializing in Credit Risk</h3><p>From financial data and fixed income toward structured credit, risk analytics and model validation.</p><span class="coming">DRAFT</span></article>
-    <article><span>02</span><h3>PD × LGD × EAD: the core of expected loss</h3><p>A practical explanation of how the three building blocks connect to credit risk.</p><span class="coming">DRAFT</span></article>
-    <article><span>03</span><h3>What does model validation actually test?</h3><p>Discrimination, calibration, stability, backtesting and limitations — without the jargon.</p><span class="coming">DRAFT</span></article>
-  </div>
-</div>
-</section>
-
-<section id="contact" class="section container contact">
-  <div class="section-label">05 / CONTACT</div>
-  <div class="contact-box">
-    <div><p class="eyebrow">OPEN TO THE RIGHT PROBLEM</p><h2>Credit Risk. Structured Credit. Risk Analytics.</h2><p>Interested in Credit Risk, Model Risk Validation, Stress Testing and Structured Credit opportunities.</p></div>
-    <div class="contact-links"><a href="https://www.linkedin.com/in/jay-sorathiya/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="mailto:YOUR_EMAIL@example.com">Email ↗</a><a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noreferrer">GitHub ↗</a></div>
-  </div>
-</section>
-</main>
-<footer><div class="container footer-inner"><span>© 2026 Jay Sorathiya</span><span>Credit Risk • Structured Finance • Risk Analytics</span></div></footer>
-<script src="js/main.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

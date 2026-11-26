@@ -10,7 +10,7 @@ Live via GitHub Pages (Settings → Pages → Deploy from branch → `main` / ro
 - `assets/jay.jpg`: profile photo
 
 ## Updating
-- Project card: edit the `#project` section in `index.html` (status, pipeline steps, links).
+- Projects: none shown for now. Add a new section (and nav link) in `index.html` when a project is finished.
 - Resume: replace `resume.pdf`.
 
 Do not publish confidential employer data, proprietary code, internal deal information, credentials or client information.

@@ -183,26 +183,6 @@ h2 { font: 700 clamp(30px, 4.4vw, 46px)/1.1 var(--font-head); letter-spacing: -1
 .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .tags span { font: 500 12.5px var(--font-mono); color: var(--teal); background: var(--glow); padding: 5px 11px; border-radius: 8px; }
 
-/* PROJECT */
-.project { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 38px; position: relative; overflow: hidden; }
-.project::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--teal), transparent); }
-.project-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
-.status { display: inline-flex; align-items: center; gap: 10px; font: 500 13px var(--font-mono); color: var(--teal); }
-.pulse { width: 9px; height: 9px; border-radius: 50%; background: var(--teal); animation: ping 2s infinite; }
-.lang { font: 500 12.5px var(--font-mono); color: var(--muted); border: 1px solid var(--line); padding: 5px 11px; border-radius: 8px; }
-.project h3 { font: 700 clamp(23px, 3vw, 31px)/1.2 var(--font-head); letter-spacing: -0.5px; margin-bottom: 12px; }
-.project > p { color: var(--muted); max-width: 70ch; margin-bottom: 26px; }
-.pipeline { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
-.step { font: 500 13px var(--font-mono); padding: 9px 14px; border-radius: 10px; background: var(--surface-2); border: 1px dashed var(--line); color: var(--muted); }
-.step.done { border: 1px solid color-mix(in srgb, var(--teal) 55%, transparent); color: var(--teal); background: var(--glow); }
-.step:not(:last-child)::after { content: " \2192"; color: var(--muted); margin-left: 6px; }
-.feature-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; margin-bottom: 28px; }
-.feature-list li { color: var(--muted); font-size: 15.5px; padding-left: 20px; position: relative; }
-.feature-list li::before { content: ""; position: absolute; left: 0; top: 10px; width: 8px; height: 8px; border-radius: 2px; background: var(--teal); }
-.feature-list b { color: var(--text); font-weight: 600; }
-.project-links { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
-.note { color: var(--muted); font-size: 14px; }
-
 /* SKILLS */
 .skill-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .skill-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
@@ -268,7 +248,6 @@ h2 { font: 700 clamp(30px, 4.4vw, 46px)/1.1 var(--font-head); letter-spacing: -1
   .hero { padding: 40px 0 64px; }
   .section { padding: 68px 0; }
   .job { padding: 22px 20px; }
-  .project { padding: 26px 20px; }
   .timeline { padding-left: 24px; }
   .job::before { left: -24px; }
   .chip-b { right: -6px; }

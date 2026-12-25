@@ -1,16 +1,18 @@
-# Jay Sorathiya — Quantitative Risk & Structured Credit Portfolio
+# Jay Sorathiya — Structured Credit & Quantitative Risk Portfolio
 
-Personal portfolio website for **Jay Sorathiya** — CLO Compliance Modeller | Financial Engineering & Structured Credit | FRM® Level I.
+Personal portfolio for **Jay Sorathiya** — CLO Compliance Modeller, Structured Credit, and FRM® Level I.
 
 - **Live site:** https://jays92.github.io/jay-sorathiya-github/
-- **Focus:** Structured Credit · CLO Compliance Modelling · Quantitative Risk · Financial Engineering
+- **Focus:** Structured Credit · CLO Compliance Modelling · Debt Capital Structure Analytics · Python
 
-## What's Inside
+## Highlights
 
-- **Institutional editorial portfolio (`index.html`)** — aligned with the current résumé (ICRA Analytics, Morningstar Inc. promotion & achievements, FRM® Level I, MBA/BBA Finance).
-- **Interactive Merton (1974) Preview** — live client-side explorer of leverage, asset volatility, drift, distance-to-default, implied PD, and standardized default tail distribution.
-- **Full Merton PD Solver (`projects/merton-pd-calculator/`)** — exact 2×2 Newton-Raphson solver recovering unobserved firm asset value (V) and asset volatility (σᵥ), with convergence diagnostics, volatility sensitivity chart, and SR 11-7-style limitation notes.
-- **Published GitHub Work Index** — links directly to real notebooks in [`JAYS92/Python-for-Finance`](https://github.com/JAYS92/Python-for-Finance).
+- **Resume-aligned positioning:** Reflects verified experience across **ICRA Analytics** and **Morningstar Inc.** (including the Senior Data Analyst promotion, recognition, FRM® Level I, MBA and BBA in Finance, and core technical stack).
+- **Vendor-neutral scope:** Omits third-party product names and internal deal details.
+- **Published GitHub code index:** Links directly to real notebooks in [`JAYS92/Python-for-Finance`](https://github.com/JAYS92/Python-for-Finance) through a container-query responsive table.
+- **Adaptive light and dark modes:** Uses `<meta name="color-scheme" content="light dark">`, CSS `light-dark()` tokens with fallbacks, and a persistent two-state toggle with zero flash of un-themed content.
+- **AI-assisted craft showcase:** Highlights practical AI usage across design direction, code-first prototyping, and human-verified delivery, paired with a custom geometric `JS` monogram logo and favicon (`assets/favicon.svg`).
+- **Accessible and zero-framework:** Static HTML, CSS, SVG, and vanilla JavaScript with WCAG AA+ contrast, logical CSS properties, keyboard focus indicators, forced-colors support, and reduced-motion respect.
 
 ## Structure
 
@@ -20,23 +22,16 @@ Personal portfolio website for **Jay Sorathiya** — CLO Compliance Modeller | F
 ├── css/
 │   └── style.css
 ├── js/
-│   ├── main.js
-│   └── merton-solver.js
+│   └── main.js
 ├── assets/
+│   ├── favicon.svg
+│   ├── jay-avatar.jpg
 │   └── jay.jpg
-├── projects/
-│   └── merton-pd-calculator/
-│       └── index.html
 ├── resume.pdf
 └── README.md
 ```
 
-## Design System
+## Updating the Site
 
-- **Palette:** Institutional cool-paper (`#F6F7F9` / `#FFFFFF`), deep ink-slate (`#0D1B2A`), pine-teal accent (`#0F6A62` / `#5EC2B7`), amber stress indicator (`#B45309`).
-- **Typography:** `Newsreader` (editorial serif headings), `Inter` (body & UI), `IBM Plex Mono` (tabular metrics, labels, formulas).
-- **Stack:** Pure static HTML, CSS, SVG, and vanilla JavaScript — zero build step, deployed directly via GitHub Pages.
-
-## Confidentiality
-
-All portfolio content reflects public résumé information and independent educational models. No employer-confidential data, proprietary code, or internal deal materials are published here.
+- Replace `resume.pdf` with the latest approved Resume when updated.
+- Keep all published content free of confidential employer data, client information, or internal deal materials.

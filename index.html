@@ -3,15 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jay Sorathiya — CLO Compliance Modeller, Structured Credit & FRM Level I. 5+ years in debt capital structure analytics and Python-led compliance modelling on Moody's CLO Manager.">
-  <meta name="theme-color" content="#0D1B2A">
-  <meta property="og:title" content="Jay Sorathiya — Quantitative Risk & Structured Credit">
-  <meta property="og:description" content="CLO Compliance Modeller | Financial Engineering & Structured Credit | FRM Level I. Python, Moody's CLO Manager, Git, Jenkins.">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var savedScheme = localStorage.getItem("color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch (e) {}
+  </script>
+  <meta name="description" content="Jay Sorathiya — CLO Compliance Modeller, Structured Credit & FRM Level I. Five years of experience across debt capital structure analytics and Python-based compliance modelling.">
+  <meta name="theme-color" content="#050507">
+  <meta property="og:title" content="Jay Sorathiya — Structured Credit &amp; Quantitative Risk">
+  <meta property="og:description" content="CLO Compliance Modeller | Structured Credit | FRM Level I. Python, Git, Jenkins, SQL, Power BI, and Excel.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jays92.github.io/jay-sorathiya-github/">
-  <meta property="og:image" content="https://jays92.github.io/jay-sorathiya-github/assets/jay.jpg">
-  <title>Jay Sorathiya — Quantitative Risk &amp; Structured Credit</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230D1B2A'/%3E%3Ctext x='32' y='41' font-family='Georgia,serif' font-size='26' font-weight='600' text-anchor='middle' fill='%23F8FAFC'%3EJS%3C/text%3E%3Crect x='46' y='42' width='6' height='6' fill='%235EC2B7'/%3E%3C/svg%3E">
+  <meta property="og:image" content="https://jays92.github.io/jay-sorathiya-github/assets/jay-avatar.jpg">
+  <title>Jay Sorathiya — Structured Credit &amp; Quantitative Risk</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
@@ -22,22 +32,47 @@
 
   <header class="site-header" id="top">
     <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="Jay Sorathiya home">
-        <span class="brand-mark">JS<span>.</span></span>
-        <span class="brand-sub">Quant Risk &amp; Credit</span>
+      <a class="brand" href="#top" aria-label="Jay Sorathiya — Home">
+        <img class="brand-icon" src="assets/favicon.svg" alt="" width="32" height="32">
+        <span class="brand-text">
+          <span class="brand-name">Jay Sorathiya</span>
+          <span class="brand-role">Structured Credit &amp; Quant Risk</span>
+        </span>
       </a>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
-        <span></span>
-        <span></span>
-      </button>
-      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
-        <a href="#profile">Profile</a>
-        <a href="#experience">Experience</a>
-        <a href="#models">Models &amp; Code</a>
-        <a href="#skills">Skills</a>
-        <a href="#credentials">Credentials</a>
-        <a class="nav-cta" href="#contact">Contact ↗</a>
-      </nav>
+
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary">
+          <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav-list" id="primaryNav">
+            <li><a href="#profile">Profile</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#work">Selected Work</a></li>
+            <li><a href="#ai-craft">AI Workflow</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#credentials">Credentials</a></li>
+            <li><a class="nav-cta" href="#contact">Contact ↗</a></li>
+          </ul>
+        </nav>
+
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color scheme">
+          <span class="theme-opt-dark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <span class="sr-only">Switch to dark mode</span>
+          </span>
+          <span class="theme-opt-light">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span class="sr-only">Switch to light mode</span>
+          </span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -45,21 +80,17 @@
     <!-- Hero -->
     <section class="hero">
       <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="hero-status">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>Open to Quantitative Risk &amp; Financial Engineering</span>
-          </div>
-          <p class="hero-name">Jay Sorathiya</p>
-          <h1>Structured credit,<br><em>modelled in code.</em></h1>
+        <div>
+          <p class="hero-kicker">CLO Compliance Modeller · FRM® Level I · MBA in Finance</p>
+          <h1>Structured credit,<br><em>built with code.</em></h1>
           <p class="hero-lead">
-            CLO Compliance Modeller with 5+ years across debt capital structure analytics and structured finance. Dedicated Python modeller on Moody's CLO Manager, FRM® Level I cleared, building reproducible risk workflows with Git and Jenkins.
+            I have more than five years of combined experience in debt capital structure analytics and CLO compliance modelling. I build and validate coverage, collateral quality, and concentration limit tests in Python—using Git for version control and Jenkins for deployment—with a proven record of 98–99% accuracy and 100% SLA compliance.
           </p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="resume.pdf" download="Jay_Sorathiya_Resume.pdf">Download résumé ↓</a>
-            <a class="btn btn-secondary" href="projects/merton-pd-calculator/">Open Merton PD Solver ↗</a>
+            <a class="btn btn-primary" href="resume.pdf" download="Jay_Sorathiya_Resume.pdf">Download Resume ↓</a>
+            <a class="btn btn-secondary" href="#experience">View experience ↓</a>
           </div>
-          <div class="hero-channels" aria-label="Direct links">
+          <div class="hero-channels" aria-label="Direct contact and profiles">
             <span>Navi Mumbai, Maharashtra</span>
             <a href="mailto:jaysorathiya107@gmail.com">jaysorathiya107@gmail.com</a>
             <a href="https://www.linkedin.com/in/jay-sorathiya/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -67,30 +98,30 @@
           </div>
         </div>
 
-        <aside class="profile-ledger" aria-label="Profile dossier">
+        <aside class="profile-dossier" aria-label="Profile snapshot">
           <div class="portrait-frame">
-            <img src="assets/jay.jpg" alt="Portrait of Jay Sorathiya" width="720" height="720">
+            <img src="assets/jay-avatar.jpg" alt="Studio avatar portrait of Jay Sorathiya" width="1024" height="1024">
           </div>
-          <div class="ledger-head">
-            <span>Dossier / 01</span>
+          <div class="dossier-head">
+            <span>Snapshot</span>
             <span>FRM® Level I · 2025</span>
           </div>
-          <dl class="ledger-rows">
-            <div class="ledger-row">
-              <dt>Current</dt>
+          <dl>
+            <div class="dossier-row">
+              <dt>Role</dt>
               <dd>Lead Associate, ICRA Analytics</dd>
             </div>
-            <div class="ledger-row">
-              <dt>Platform</dt>
-              <dd>Moody's CLO Manager · Python</dd>
+            <div class="dossier-row">
+              <dt>Domain</dt>
+              <dd>CLO Compliance · Credit</dd>
             </div>
-            <div class="ledger-row">
-              <dt>Focus</dt>
-              <dd>CLO Compliance · Quant Risk</dd>
+            <div class="dossier-row">
+              <dt>Stack</dt>
+              <dd>Python · Git · Jenkins · SQL</dd>
             </div>
-            <div class="ledger-row">
-              <dt>Delivery</dt>
-              <dd>Git · Jenkins CI/CD · SQL</dd>
+            <div class="dossier-row">
+              <dt>Base</dt>
+              <dd>Navi Mumbai, India</dd>
             </div>
           </dl>
         </aside>
@@ -100,19 +131,19 @@
         <div class="container metrics-grid">
           <div class="metric-cell">
             <div class="metric-val tabular">5<span>+</span> yrs</div>
-            <div class="metric-label">Debt capital structure analytics &amp; CLO compliance modelling</div>
+            <div class="metric-label">Combined experience in debt capital structure analytics and CLO modelling</div>
           </div>
           <div class="metric-cell">
             <div class="metric-val tabular">98–99<span>%</span></div>
-            <div class="metric-label">Accuracy extracting structural data from SEC &amp; credit filings</div>
+            <div class="metric-label">Accuracy extracting financial and structural details from regulatory filings</div>
           </div>
           <div class="metric-cell">
             <div class="metric-val tabular">100<span>%</span></div>
-            <div class="metric-label">SLA compliance across variable deal volumes &amp; reporting cycles</div>
+            <div class="metric-label">SLA compliance across reporting deadlines and variable deal volumes</div>
           </div>
           <div class="metric-cell">
             <div class="metric-val tabular"><span>+</span>15–20<span>%</span></div>
-            <div class="metric-label">Consistent production output above Morningstar benchmarks</div>
+            <div class="metric-label">Production output consistently above target benchmarks at Morningstar</div>
           </div>
         </div>
       </div>
@@ -123,67 +154,65 @@
       <div class="container">
         <div class="section-header">
           <span class="section-idx">01 / Profile</span>
-          <div>
-            <h2 class="section-title">Bridging structured credit expertise with <em>programmatic modelling.</em></h2>
-          </div>
+          <h2 class="section-title">Combining structured credit expertise with <em>repeatable automation.</em></h2>
         </div>
 
         <div class="summary-grid">
           <div class="prose">
             <p class="lead-para">
-              Over the past five years, my work has progressed from dissecting debt capital structures and regulatory disclosures to authoring production Python compliance models for live CLO transactions.
+              My career connects detailed fixed-income analysis with programmatic execution—moving from regulatory filing reviews to dedicated Python modelling for live CLO compliance workflows.
             </p>
             <p>
-              At <strong>Morningstar Inc.</strong>, I validated fixed income and structured finance datasets across thousands of instruments—tracking covenants, lifecycle changes, and redemption mechanics from 8-K, 10-K, 6-K, 424B2, and FWP filings with 98–99% accuracy while outperforming production benchmarks by 15–20%.
+              At <strong>Morningstar Inc.</strong>, I maintained and validated debt capital structure datasets across thousands of fixed-income and structured-finance instruments. I reviewed 8-K, 10-K, 6-K, 424B2, and FWP filings with 98–99% accuracy while exceeding production targets by 15–20%.
             </p>
             <p>
-              At <strong>ICRA Analytics</strong>, I serve as the team's dedicated Python modeller on <strong>Moody's CLO Manager</strong>, implementing coverage tests, collateral quality tests, and concentration limit tests for new deal onboarding, resets, and refinancings under Git version control and Jenkins deployment workflows.
+              At <strong>ICRA Analytics</strong>, I serve as the team's dedicated Python modeller for CLO compliance testing—covering coverage tests, collateral quality tests, and concentration limit tests—while managing model code with Git version control and Jenkins deployment workflows.
             </p>
             <p>
-              With an MBA in Finance and FRM® Level I cleared, I am now targeting <strong>Financial Engineering and Quantitative Risk</strong> roles where credit intuition, clean code, and rigorous validation belong together.
+              With an MBA in Finance and FRM® Level I cleared, my work centers on structured credit fundamentals, clean engineering, and consistent, verifiable outputs.
             </p>
-            <div class="btn-row" style="margin-top: 8px;">
-              <a class="inline-link" href="#experience">Review career timeline ↓</a>
-              <a class="inline-link" href="https://github.com/JAYS92/Python-for-Finance" target="_blank" rel="noopener">Browse Python notebooks ↗</a>
+            <div class="btn-row" style="margin-block-start: 6px;">
+              <a class="inline-link" href="#experience">Explore experience ↓</a>
+              <a class="inline-link" href="#ai-craft">Explore AI-assisted workflow ↓</a>
             </div>
           </div>
 
           <aside class="schematic-box" aria-label="CLO compliance modelling workflow">
             <div class="schematic-header">
-              <span class="mono-label">Production Workflow</span>
-              <span class="mono-label" style="color: var(--accent);">CLO Compliance Engine</span>
+              <span class="mono-label">Workflow Overview</span>
+              <span class="mono-label" style="color: var(--accent);">Code-First Compliance</span>
             </div>
-            <div class="schematic-steps">
+            <div>
               <div class="schematic-step">
                 <div class="step-num tabular">01</div>
                 <div>
-                  <h3>Deal Onboarding &amp; Amendments</h3>
-                  <p>Translate new CLO indentures, resets, and refinancings into structured test specifications under non-fixed deal volumes.</p>
+                  <h3>Onboarding &amp; Amendments</h3>
+                  <p>Build and update CLO deal models on demand for new deals, resets, and refinancings under variable deal volumes.</p>
                 </div>
               </div>
               <div class="schematic-step">
                 <div class="step-num tabular">02</div>
                 <div>
-                  <h3>Python Modelling on Moody's CLO Manager</h3>
-                  <p>Code and validate all three compliance pillars: coverage tests, collateral quality tests, and concentration limit tests.</p>
+                  <h3>Three-Pillar Python Modelling</h3>
+                  <p>Implement and validate coverage tests, collateral quality tests, and concentration limit tests in Python.</p>
                 </div>
               </div>
               <div class="schematic-step">
                 <div class="step-num tabular">03</div>
                 <div>
-                  <h3>Git Version Control &amp; Jenkins CI/CD</h3>
-                  <p>Track model changes in Git repositories and deploy finalized compliance models through controlled Jenkins workflows.</p>
+                  <h3>Git &amp; Jenkins Delivery</h3>
+                  <p>Maintain model code in Git repositories and collaborate through Jenkins-managed workflows to deploy finalized models.</p>
                 </div>
               </div>
               <div class="schematic-step">
                 <div class="step-num tabular">04</div>
                 <div>
-                  <h3>Repeatable, Auditable Test Runs</h3>
-                  <p>Replace manual compliance execution with consistent, code-first checks delivered within strict client SLAs.</p>
+                  <h3>Repeatable SLA Execution</h3>
+                  <p>Reduce manual test-run effort and improve the repeatability of compliance checks across deals within client SLAs.</p>
                 </div>
               </div>
             </div>
-            <p class="schematic-footnote">Workflow reflects public résumé scope — no proprietary code or client deal data.</p>
+            <p class="schematic-footnote">High-level workflow summary reflecting public Resume scope only.</p>
           </aside>
         </div>
       </div>
@@ -194,9 +223,7 @@
       <div class="container">
         <div class="section-header">
           <span class="section-idx">02 / Experience</span>
-          <div>
-            <h2 class="section-title">Career history grounded in <em>credit &amp; data integrity.</em></h2>
-          </div>
+          <h2 class="section-title">Five years of <em>structured finance and data precision.</em></h2>
         </div>
 
         <div class="exp-table">
@@ -210,17 +237,17 @@
             <div class="exp-body">
               <h3>Lead Associate — CLO Compliance Modelling</h3>
               <ul class="exp-bullets">
-                <li>Model all three categories of CLO compliance tests — <strong>coverage tests</strong>, <strong>collateral quality tests</strong>, and <strong>concentration limit tests</strong> — in Python on the <strong>Moody's CLO Manager</strong> platform, serving as the team's dedicated Python modeller.</li>
-                <li>Build and update CLO deal models on demand, including <strong>new deal onboarding</strong> and amendments for <strong>resets and refinancings</strong>, consistently meeting client SLAs across variable, non-fixed deal volumes.</li>
-                <li>Maintain model code in <strong>Git</strong> repositories for version control and collaborate through <strong>Jenkins-managed CI/CD workflows</strong> to control and deploy finalized models into production.</li>
-                <li>Bridge traditional structured credit modelling with a code-first, automation-driven approach, reducing manual test-run effort and improving repeatability of compliance checks across deals.</li>
+                <li>Model all three categories of CLO compliance tests — <strong>coverage tests</strong>, <strong>collateral quality tests</strong>, and <strong>concentration limit tests</strong> — in Python, serving as the team's dedicated Python modeller for compliance testing.</li>
+                <li>Build and update CLO deal models on demand, including <strong>new deal onboarding</strong> and amendments for <strong>resets and refinancings</strong>, consistently delivering within client SLAs despite variable, non-fixed deal volumes.</li>
+                <li>Maintain model code in <strong>Git</strong> repositories for version control and collaborate through <strong>Jenkins-managed workflows</strong> to control and deploy finalized models into production.</li>
+                <li>Bridge traditional structured credit modelling with a code-first, automation-driven approach, reducing manual test-run effort and improving the repeatability of compliance checks across deals.</li>
               </ul>
               <div class="tag-list">
                 <span class="tag tag-accent">Python</span>
-                <span class="tag">Moody's CLO Manager</span>
-                <span class="tag">CLO Compliance</span>
+                <span class="tag">CLO Compliance Testing</span>
                 <span class="tag">Git</span>
-                <span class="tag">Jenkins</span>
+                <span class="tag">Jenkins CI/CD</span>
+                <span class="tag">Structured Credit</span>
               </div>
             </div>
           </article>
@@ -235,11 +262,11 @@
             <div class="exp-body">
               <h3>Senior Data Analyst</h3>
               <ul class="exp-bullets">
-                <li>Promoted from Data Analyst in recognition of sustained accuracy, ownership, and benchmark-beating performance in debt capital structure analytics.</li>
+                <li>Promoted from Data Analyst in recognition of consistent accuracy and strong performance in debt capital structure analytics.</li>
               </ul>
               <div class="tag-list">
                 <span class="tag">Debt Capital Structure</span>
-                <span class="tag">Quality Leadership</span>
+                <span class="tag">Quality Benchmark</span>
                 <span class="tag">Fixed Income</span>
               </div>
             </div>
@@ -254,7 +281,7 @@
             <div class="exp-body">
               <h3>Data Analyst</h3>
               <ul class="exp-bullets">
-                <li>Maintained and validated debt capital structure datasets across thousands of fixed income and structured finance instruments, achieving <strong>100% SLA compliance</strong> across all reporting deadlines.</li>
+                <li>Maintained and validated debt capital structure datasets across thousands of fixed-income and structured-finance instruments, achieving <strong>100% SLA compliance</strong> across all reporting deadlines.</li>
                 <li>Tracked lifecycle changes to instrument terms, covenants, and redemption structures to ensure data integrity, regulatory adherence, and timely client reporting.</li>
                 <li>Reviewed and analyzed regulatory filings (<strong>8-K, 10-K, 6-K, 424B2, FWP</strong>), extracting key financial and structural details with <strong>98–99% accuracy</strong> while exceeding production targets by <strong>15–20%</strong>.</li>
                 <li>Contributed to the <strong>Private Equity</strong> vertical during a two-month cross-functional resource swing, processing <strong>100+ companies</strong> and strengthening inter-vertical collaboration.</li>
@@ -262,8 +289,7 @@
               </ul>
               <div class="tag-list">
                 <span class="tag">Fixed Income</span>
-                <span class="tag">Structured Finance</span>
-                <span class="tag">8-K / 10-K / 424B2 / FWP</span>
+                <span class="tag">8-K / 10-K / 6-K / 424B2 / FWP</span>
                 <span class="tag">Covenants</span>
                 <span class="tag">Private Equity</span>
               </div>
@@ -273,195 +299,160 @@
       </div>
     </section>
 
-    <!-- 03 Models & Code -->
-    <section class="section" id="models">
+    <!-- 03 Selected Work -->
+    <section class="section" id="work">
       <div class="container">
         <div class="section-header">
-          <span class="section-idx">03 / Models &amp; Code</span>
+          <span class="section-idx">03 / Selected Work</span>
           <div>
-            <h2 class="section-title">Quantitative prototypes &amp; <em>reproducible notebooks.</em></h2>
+            <h2 class="section-title">Published code &amp; <em>finance notebooks.</em></h2>
             <p class="section-subtitle">
-              Independent study work demonstrating structural credit intuition, portfolio theory, and simulation in Python and client-side math. Planned work is explicitly labelled.
+              Public Jupyter notebooks exploring return calculations, portfolio risk, asset pricing, regression, and simulation in Python.
             </p>
           </div>
         </div>
 
-        <!-- Live Interactive Preview: Merton Model -->
-        <div class="model-console" aria-label="Interactive Merton Distance-to-Default preview">
-          <div class="console-bar">
-            <div class="console-title">
-              <span class="dot" aria-hidden="true"></span>
-              <span>Interactive Prototype · Merton (1974) Structural Credit Model</span>
+        <div class="repo-panel">
+          <div class="repo-head">
+            <div>
+              <span class="mono-label">GitHub Repository</span>
+              <h3>Python-for-Finance</h3>
             </div>
-            <span class="console-status">LIVE IN-BROWSER CALCULATION</span>
+            <a class="inline-link" href="https://github.com/JAYS92/Python-for-Finance" target="_blank" rel="noopener">Open repository ↗</a>
           </div>
-
-          <div class="console-grid">
-            <div class="console-left">
-              <div>
-                <h3>Distance-to-Default &amp; Implied PD Explorer</h3>
-                <p>
-                  Test how leverage (D/V), asset volatility (σᵥ), and risk-free drift drive distance-to-default and the model-implied probability of default over a 1-year horizon.
-                </p>
-                <div class="formula-strip">
-                  DD = [ ln(V/D) + (μ − ½σᵥ²)T ] / <span>(σᵥ√T)</span> &nbsp;·&nbsp; PD = N(−DD)
-                </div>
-              </div>
-
-              <div class="control-group">
-                <div class="slider-row">
-                  <div class="slider-label">
-                    <label for="levRange">Leverage ratio (D / V)</label>
-                    <output id="levOut" for="levRange" class="tabular">55%</output>
-                  </div>
-                  <input id="levRange" type="range" min="15" max="95" step="1" value="55">
-                </div>
-                <div class="slider-row">
-                  <div class="slider-label">
-                    <label for="volRange">Asset volatility (σᵥ)</label>
-                    <output id="volOut" for="volRange" class="tabular">24%</output>
-                  </div>
-                  <input id="volRange" type="range" min="8" max="60" step="1" value="24">
-                </div>
-                <div class="slider-row">
-                  <div class="slider-label">
-                    <label for="driftRange">Expected asset drift (μ)</label>
-                    <output id="driftOut" for="driftRange" class="tabular">5.0%</output>
-                  </div>
-                  <input id="driftRange" type="range" min="-5" max="15" step="0.5" value="5">
-                </div>
-              </div>
-            </div>
-
-            <div class="console-right">
-              <div class="readout-grid">
-                <div class="readout-cell">
-                  <small>Distance-to-Default</small>
-                  <strong id="outDD" class="tabular">2.58 σ</strong>
-                </div>
-                <div class="readout-cell is-highlight" id="pdCell">
-                  <small>1Y Implied PD</small>
-                  <strong id="outPD" class="tabular">0.49%</strong>
-                </div>
-                <div class="readout-cell">
-                  <small>Spread Proxy (LGD 45%)</small>
-                  <strong id="outSpread" class="tabular">22 bps</strong>
-                </div>
-              </div>
-
-              <div class="chart-frame">
-                <svg id="mertonPreviewSvg" viewBox="0 0 460 175" width="100%" height="175" role="img" aria-label="Standard normal distribution showing distance-to-default and shaded default tail area"></svg>
-                <div class="chart-caption">
-                  <span>Z ~ N(0, 1) standardized asset return at T = 1 yr</span>
-                  <span id="tailCaption" class="tabular">Shaded tail: P(Z ≤ −2.58)</span>
-                </div>
-              </div>
-
-              <div class="console-actions">
-                <span class="mono-label" style="color: var(--on-dark-subtle);">Full version includes Newton-Raphson (V, σᵥ) solver</span>
-                <a class="console-link" href="projects/merton-pd-calculator/">Launch full solver &amp; docs ↗</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Real Published Repo + Honest Roadmap -->
-        <div class="work-split">
-          <div class="repo-panel">
-            <div class="repo-head">
-              <div>
-                <span class="mono-label">Published Repository · GitHub</span>
-                <h3>Python-for-Finance</h3>
-              </div>
-              <a class="inline-link" href="https://github.com/JAYS92/Python-for-Finance" target="_blank" rel="noopener">View on GitHub ↗</a>
-            </div>
+          <p class="repo-summary">
+            Independent notebooks built with Python, NumPy, pandas, SciPy, Matplotlib, and yfinance.
+          </p>
+          <div tabindex="0" role="region" aria-labelledby="notebooks-caption" class="table-wrapper">
             <table class="notebook-table">
+              <caption id="notebooks-caption">Notebooks in JAYS92/Python-for-Finance</caption>
               <thead>
                 <tr>
-                  <th>Notebook</th>
-                  <th>Focus</th>
-                  <th>Domain</th>
+                  <th scope="col">Notebook</th>
+                  <th scope="col">Focus</th>
+                  <th scope="col">Area</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td class="nb-name"><a href="https://github.com/JAYS92/Python-for-Finance/blob/main/Monte_carlo_simulation.ipynb" target="_blank" rel="noopener">Monte_carlo_simulation.ipynb</a></td>
-                  <td class="nb-desc">Stochastic price path simulation using normal inverse CDF (SciPy), drift, and log-return volatility.</td>
+                  <th scope="row" class="nb-name"><a href="https://github.com/JAYS92/Python-for-Finance/blob/main/Monte_carlo_simulation.ipynb" target="_blank" rel="noopener">Monte_carlo_simulation.ipynb</a></th>
+                  <td class="nb-desc">Price path simulation using drift, volatility, and the SciPy normal inverse CDF.</td>
                   <td class="nb-topic">Simulation</td>
                 </tr>
                 <tr>
-                  <td class="nb-name"><a href="https://github.com/JAYS92/Python-for-Finance/blob/main/markowitz_portfolio.ipynb" target="_blank" rel="noopener">markowitz_portfolio.ipynb</a></td>
-                  <td class="nb-desc">Mean-variance portfolio construction, expected return vs. variance frontier using NumPy &amp; pandas.</td>
+                  <th scope="row" class="nb-name"><a href="https://github.com/JAYS92/Python-for-Finance/blob/main/markowitz_portfolio.ipynb" target="_blank" rel="noopener">markowitz_portfolio.ipynb</a></th>
+                  <td class="nb-desc">Mean-variance portfolio risk and return trade-offs across sampled weight allocations.</td>
                   <td class="nb-topic">Portfolio Theory</td>
                 </tr>
                 <tr>
-                  <td class="nb-name"><a href="https://github.com/JAYS92/Python-for-Finance/blob/main/CAPM.ipynb" target="_blank" rel="noopener">CAPM.ipynb</a></td>
-                  <td class="nb-desc">Beta estimation, covariance/variance decomposition, and Capital Asset Pricing Model expected returns.</td>
+                  <th scope="row" class="nb-name"><a href="https://github.com/JAYS92/Python-for-Finance/blob/main/CAPM.ipynb" target="_blank" rel="noopener">CAPM.ipynb</a></th>
+                  <td class="nb-desc">Beta estimation and expected return calculation under the Capital Asset Pricing Model.</td>
                   <td class="nb-topic">Asset Pricing</td>
                 </tr>
                 <tr>
-                  <td class="nb-name"><a href="https://github.com/JAYS92/Python-for-Finance/blob/main/risk.ipynb" target="_blank" rel="noopener">risk.ipynb</a></td>
-                  <td class="nb-desc">Security volatility, annualized risk metrics, covariance matrices, and diversification comparisons.</td>
+                  <th scope="row" class="nb-name"><a href="https://github.com/JAYS92/Python-for-Finance/blob/main/risk.ipynb" target="_blank" rel="noopener">risk.ipynb</a></th>
+                  <td class="nb-desc">Security volatility, annualized risk metrics, covariance, and diversification comparisons.</td>
                   <td class="nb-topic">Risk Metrics</td>
                 </tr>
                 <tr>
-                  <td class="nb-name"><a href="https://github.com/JAYS92/Python-for-Finance/blob/main/Regression.ipynb" target="_blank" rel="noopener">Regression.ipynb</a></td>
-                  <td class="nb-desc">Linear regression modelling applied to real estate pricing data (<code>Housing.xlsx</code>).</td>
-                  <td class="nb-topic">Econometrics</td>
+                  <th scope="row" class="nb-name"><a href="https://github.com/JAYS92/Python-for-Finance/blob/main/Regression.ipynb" target="_blank" rel="noopener">Regression.ipynb</a></th>
+                  <td class="nb-desc">Linear regression workflow applied to sample housing data.</td>
+                  <td class="nb-topic">Statistics</td>
                 </tr>
                 <tr>
-                  <td class="nb-name"><a href="https://github.com/JAYS92/Python-for-Finance/blob/main/single%20security%20simple%20and%20log%20return.ipynb" target="_blank" rel="noopener">single security simple and log return.ipynb</a></td>
-                  <td class="nb-desc">Foundational simple vs. logarithmic return calculations alongside portfolio &amp; index return notebooks.</td>
+                  <th scope="row" class="nb-name"><a href="https://github.com/JAYS92/Python-for-Finance/blob/main/single%20security%20simple%20and%20log%20return.ipynb" target="_blank" rel="noopener">single security simple and log return.ipynb</a></th>
+                  <td class="nb-desc">Simple and logarithmic return calculations alongside portfolio and index return notebooks.</td>
                   <td class="nb-topic">Foundations</td>
                 </tr>
               </tbody>
             </table>
           </div>
-
-          <aside class="roadmap-panel" aria-label="Planned research studies">
-            <span class="mono-label">Research Queue</span>
-            <h3>Next studies in scope</h3>
-            <p>Each study will publish methodology notes, assumptions, test cases, and explicit model limitations.</p>
-            <div class="roadmap-list">
-              <div class="roadmap-item">
-                <div class="roadmap-item-top">
-                  <h4>CLO OC/IC Cushion Sensitivity</h4>
-                  <span class="status-pill">Planned</span>
-                </div>
-                <p>Illustrative synthetic pool demonstrating how rating downgrades and defaults stress coverage tests.</p>
-              </div>
-              <div class="roadmap-item">
-                <div class="roadmap-item-top">
-                  <h4>Credit Migration Matrix</h4>
-                  <span class="status-pill">Planned</span>
-                </div>
-                <p>Multi-horizon transition probabilities and portfolio expected loss using Markov-chain math.</p>
-              </div>
-              <div class="roadmap-item">
-                <div class="roadmap-item-top">
-                  <h4>Model Validation Checklist</h4>
-                  <span class="status-pill">Planned</span>
-                </div>
-                <p>Structured backtesting, stability, and boundary-condition testing aligned with SR 11-7 principles.</p>
-              </div>
-            </div>
-          </aside>
         </div>
 
         <p class="work-disclaimer">
-          Independent educational and research work only. No employer-confidential data, proprietary models, client records, or internal deal materials are included anywhere on this site.
+          Independent educational work only. No confidential employer data, client records, or internal deal materials are published on this site.
         </p>
       </div>
     </section>
 
-    <!-- 04 Skills -->
+    <!-- 04 AI-Assisted Craft -->
+    <section class="ai-band" id="ai-craft">
+      <div class="container">
+        <div class="ai-header">
+          <span class="section-idx">04 / AI-Assisted Craft</span>
+          <div>
+            <h2 class="section-title">Practical AI usage in <em>design, code, and review.</em></h2>
+            <p class="section-subtitle">
+              This portfolio is a live example of how I use modern AI tools as a structured productivity multiplier—directing architecture, copy, visual craft, and verification rather than relying on generic output.
+            </p>
+          </div>
+        </div>
+
+        <div class="ai-layout">
+          <div class="ai-pillars">
+            <article class="ai-pillar">
+              <div class="ai-pillar-num tabular">01 · DESIGN DIRECTION</div>
+              <h3>System-First Visual Design</h3>
+              <p>Directed the site's editorial layout, light and dark color palettes, typography pairing, custom SVG monogram logo, and favicon through iterative prompting and design critique.</p>
+            </article>
+            <article class="ai-pillar">
+              <div class="ai-pillar-num tabular">02 · ENGINEERING</div>
+              <h3>Accelerated Code &amp; Prototyping</h3>
+              <p>Pairs AI-assisted coding with Git branches and pull-request reviews to move quickly from concept to clean, responsive HTML, CSS, and JavaScript.</p>
+            </article>
+            <article class="ai-pillar">
+              <div class="ai-pillar-num tabular">03 · VERIFICATION</div>
+              <h3>Human-in-the-Loop Accuracy</h3>
+              <p>Every Resume metric, wording choice, link, contrast ratio, and responsive layout state is manually reviewed before merge—applying finance-grade rigor to AI workflows.</p>
+            </article>
+            <article class="ai-pillar">
+              <div class="ai-pillar-num tabular">04 · STANDARDS</div>
+              <h3>Modern Web &amp; Accessibility</h3>
+              <p>Incorporates current web standards—semantic landmarks, adaptive light and dark themes, container-query tables, WCAG AA+ contrast, and forced-colors support.</p>
+            </article>
+          </div>
+
+          <aside class="colophon-card" aria-label="Site design and build specification">
+            <div class="colophon-top">
+              <img src="assets/favicon.svg" alt="JS monogram logo mark" width="42" height="42">
+              <div>
+                <h3>Site Colophon</h3>
+                <span>AI-Assisted · Human-Verified</span>
+              </div>
+            </div>
+            <dl>
+              <div class="colophon-row">
+                <dt>Identity</dt>
+                <dd>Custom geometric JS monogram &amp; tranche-bar favicon</dd>
+              </div>
+              <div class="colophon-row">
+                <dt>Themes</dt>
+                <dd>Adaptive light &amp; dark modes with persistent toggle</dd>
+              </div>
+              <div class="colophon-row">
+                <dt>Type</dt>
+                <dd>Newsreader serif · Inter · IBM Plex Mono</dd>
+              </div>
+              <div class="colophon-row">
+                <dt>Stack</dt>
+                <dd>Zero-framework static HTML, CSS, SVG &amp; vanilla JS</dd>
+              </div>
+              <div class="colophon-row">
+                <dt>Workflow</dt>
+                <dd>Feature branches &amp; PR reviews on GitHub Pages</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 Core Skills -->
     <section class="section section-surface" id="skills">
       <div class="container">
         <div class="section-header">
-          <span class="section-idx">04 / Skills &amp; Stack</span>
-          <div>
-            <h2 class="section-title">Structured finance depth meets <em>engineering discipline.</em></h2>
-          </div>
+          <span class="section-idx">05 / Core Skills</span>
+          <h2 class="section-title">Structured credit foundations &amp; <em>technical toolkit.</em></h2>
         </div>
 
         <div class="skills-grid">
@@ -471,65 +462,65 @@
             <ul class="skill-list">
               <li>
                 <strong>CLO Compliance Testing</strong>
-                <span>Coverage, collateral quality &amp; concentration limits</span>
+                <span>Coverage, collateral quality, and concentration limit tests</span>
               </li>
               <li>
-                <strong>Deal Lifecycle &amp; Amendments</strong>
-                <span>New deal onboarding, resets &amp; refinancings</span>
+                <strong>Structured Finance Modelling</strong>
+                <span>New deal onboarding, resets, and refinancing amendments</span>
               </li>
               <li>
                 <strong>Debt Capital Structure</strong>
-                <span>Fixed income terms, covenants &amp; redemptions</span>
+                <span>Instrument terms, covenants, and lifecycle tracking</span>
               </li>
               <li>
-                <strong>Regulatory Filing Analysis</strong>
-                <span>SEC filings: 8-K, 10-K, 6-K, 424B2, FWP</span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="skill-col">
-            <div class="skill-col-idx">B · QUANTITATIVE</div>
-            <h3>Risk &amp; Modelling</h3>
-            <ul class="skill-list">
-              <li>
-                <strong>FRM® Level I Foundations</strong>
-                <span>Quantitative analysis, valuation &amp; risk models</span>
-              </li>
-              <li>
-                <strong>Structural Credit Risk</strong>
-                <span>Merton distance-to-default &amp; implied PD</span>
-              </li>
-              <li>
-                <strong>Portfolio &amp; Asset Pricing</strong>
-                <span>Markowitz optimization, CAPM &amp; regression</span>
-              </li>
-              <li>
-                <strong>Simulation &amp; Stress Testing</strong>
-                <span>Monte Carlo paths &amp; sensitivity analysis</span>
+                <strong>Regulatory Filings</strong>
+                <span>8-K, 10-K, 6-K, 424B2, and FWP extraction and review</span>
               </li>
             </ul>
           </div>
 
           <div class="skill-col">
-            <div class="skill-col-idx">C · ENGINEERING</div>
-            <h3>Tools &amp; Delivery</h3>
+            <div class="skill-col-idx">B · ENGINEERING &amp; DATA</div>
+            <h3>Modelling &amp; Delivery</h3>
             <ul class="skill-list">
               <li>
-                <strong>Python</strong>
-                <span>Compliance modelling, NumPy, pandas, SciPy, Matplotlib</span>
+                <strong>Python (Modelling)</strong>
+                <span>Compliance modelling, NumPy, pandas, SciPy, and Matplotlib</span>
               </li>
               <li>
-                <strong>Moody's CLO Manager</strong>
-                <span>Dedicated Python compliance test implementation</span>
+                <strong>Git (Version Control)</strong>
+                <span>Repository management, branching, and PR workflows</span>
               </li>
               <li>
-                <strong>Git &amp; Jenkins CI/CD</strong>
-                <span>Version control &amp; controlled production deployment</span>
+                <strong>Jenkins (CI/CD)</strong>
+                <span>Controlled deployment workflows into production</span>
               </li>
               <li>
                 <strong>SQL · Power BI · Excel</strong>
-                <span>Data querying, analytics reporting &amp; financial modelling</span>
+                <span>Data querying, reporting, and financial analysis</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-col">
+            <div class="skill-col-idx">C · MODERN PRACTICE</div>
+            <h3>Risk &amp; AI Workflow</h3>
+            <ul class="skill-list">
+              <li>
+                <strong>FRM® Level I Knowledge</strong>
+                <span>Foundations of risk, quantitative analysis, and valuation</span>
+              </li>
+              <li>
+                <strong>AI-Assisted Design &amp; Build</strong>
+                <span>Iterative prompting for UI systems, prototyping, and documentation</span>
+              </li>
+              <li>
+                <strong>Code-First Automation</strong>
+                <span>Replacing manual checks with repeatable scripts</span>
+              </li>
+              <li>
+                <strong>Quality &amp; Verification</strong>
+                <span>98–99% filing accuracy and 100% SLA delivery record</span>
               </li>
             </ul>
           </div>
@@ -537,14 +528,12 @@
       </div>
     </section>
 
-    <!-- 05 Credentials -->
+    <!-- 06 Credentials & Recognition -->
     <section class="section" id="credentials">
       <div class="container">
         <div class="section-header">
-          <span class="section-idx">05 / Credentials</span>
-          <div>
-            <h2 class="section-title">Education, certification &amp; <em>recognition.</em></h2>
-          </div>
+          <span class="section-idx">06 / Credentials</span>
+          <h2 class="section-title">Education, certification &amp; <em>recognition.</em></h2>
         </div>
 
         <div class="cred-split">
@@ -553,7 +542,7 @@
               <span class="cred-year tabular">2025</span>
               <div>
                 <h3>Financial Risk Manager (FRM®) — Level I</h3>
-                <p>Global Association of Risk Professionals (GARP)</p>
+                <p>Level I Cleared</p>
               </div>
               <span class="cred-score">Cleared</span>
             </article>
@@ -576,33 +565,33 @@
           </div>
 
           <aside class="awards-box" aria-label="Awards and recognition">
-            <h3>Performance Recognition</h3>
+            <h3>Recognition</h3>
             <div class="award-item">
               <h4>Star of the Quarter — Q1 2025</h4>
-              <p>Morningstar Inc. · Awarded for innovation, accuracy, and consistently exceeding quality benchmarks in debt capital structure analytics.</p>
+              <p>Morningstar Inc. · Recognized for innovation, accuracy, and consistently exceeding quality benchmarks.</p>
             </div>
             <div class="award-item">
               <h4>Multiple Spot Awards</h4>
-              <p>Morningstar Inc. · Recognized across cycles for SLA reliability (100%), high accuracy (98–99%), and cross-vertical Private Equity support (100+ companies).</p>
+              <p>Morningstar Inc. · Awarded for dependable SLA execution, analytical accuracy, and cross-functional collaboration.</p>
             </div>
           </aside>
         </div>
       </div>
     </section>
 
-    <!-- 06 Contact -->
+    <!-- 07 Contact -->
     <section class="contact-band" id="contact">
       <div class="container contact-grid">
         <div>
-          <p class="section-idx">06 / Contact</p>
-          <h2>Let's discuss <em>quantitative risk,</em> credit &amp; modelling roles.</h2>
+          <p class="section-idx">07 / Contact</p>
+          <h2>Get in <em>touch.</em></h2>
           <p class="contact-lead">
-            Available for conversations around Financial Engineering, Quantitative Credit Risk, Structured Finance Analytics, and Model Risk opportunities.
+            Feel free to reach out for professional conversations, collaborations, or questions about my work in structured credit, data analytics, and code-first workflows.
           </p>
           <div class="btn-row">
             <a class="btn btn-light" href="mailto:jaysorathiya107@gmail.com">Email Jay ↗</a>
             <button class="btn btn-ghost-dark" id="copyEmailBtn" type="button" data-email="jaysorathiya107@gmail.com">Copy email</button>
-            <a class="btn btn-ghost-dark" href="resume.pdf" download="Jay_Sorathiya_Resume.pdf">Résumé PDF ↓</a>
+            <a class="btn btn-ghost-dark" href="resume.pdf" download="Jay_Sorathiya_Resume.pdf">Resume PDF ↓</a>
           </div>
           <span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span>
         </div>
@@ -635,8 +624,11 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© <span id="year">2026</span> Jay Sorathiya</span>
-      <span>Structured Credit · Quantitative Risk · Python</span>
+      <span class="footer-brand">
+        <img src="assets/favicon.svg" alt="" width="22" height="22">
+        <span>© <span id="year">2026</span> Jay Sorathiya</span>
+      </span>
+      <span>Structured Credit · Data Analytics · AI-Assisted Craft</span>
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>

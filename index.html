@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261226">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -312,7 +312,7 @@
           </div>
         </div>
 
-        <article class="repo-panel repo-featured">
+        <article class="repo-panel">
           <div class="repo-head">
             <div>
               <span class="mono-label">Featured Repository · Python Package</span>
@@ -326,19 +326,44 @@
           <p class="repo-summary">
             Modular implementation of the Merton (1974) structural credit model that infers unobserved firm asset value, asset volatility, distance-to-default, and implied probability of default from market data.
           </p>
-          <div class="repo-meta-grid">
-            <div class="repo-meta-cell">
-              <span class="mono-label">Architecture</span>
-              <p>Separated into <code>math_core.py</code>, log-space <code>solver.py</code> (<code>scipy.optimize.root</code>), and <code>data.py</code> (KMV default point &amp; 252-day log-return volatility).</p>
-            </div>
-            <div class="repo-meta-cell">
-              <span class="mono-label">Validation</span>
-              <p><strong>21 passing pytest checks</strong> covering BSM identities, dual-equation round-trip convergence, de-levering, unit scale invariance, and input guards.</p>
-            </div>
-            <div class="repo-meta-cell">
-              <span class="mono-label">Live Walkthrough</span>
-              <p>Compares <strong>MSFT</strong>, <strong>AAPL</strong>, and <strong>F</strong> with standardized default-tail and nonlinear PD sensitivity charts using public <code>yfinance</code> data.</p>
-            </div>
+          <div tabindex="0" role="region" aria-labelledby="merton-caption" class="table-wrapper">
+            <table class="notebook-table merton-table">
+              <caption id="merton-caption">Modules in JAYS92/merton-credit-model</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Module</th>
+                  <th scope="col">Focus</th>
+                  <th scope="col">Layer</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row" class="nb-name"><a href="https://github.com/JAYS92/merton-credit-model/blob/main/src/merton/math_core.py" target="_blank" rel="noopener">src/merton/math_core.py</a></th>
+                  <td class="nb-desc">Pure Black-Scholes-Merton equations: d1, d2, equity call value, Itô link, distance-to-default, and implied PD.</td>
+                  <td class="nb-topic">Core Math</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="nb-name"><a href="https://github.com/JAYS92/merton-credit-model/blob/main/src/merton/solver.py" target="_blank" rel="noopener">src/merton/solver.py</a></th>
+                  <td class="nb-desc">Log-space <code>scipy.optimize.root</code> solver returning immutable <code>MertonResult</code> metrics and residuals.</td>
+                  <td class="nb-topic">Solver</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="nb-name"><a href="https://github.com/JAYS92/merton-credit-model/blob/main/src/merton/data.py" target="_blank" rel="noopener">src/merton/data.py</a></th>
+                  <td class="nb-desc">KMV default point (ST + 0.5 × LT), 252-day log-return volatility, and currency-mismatch checks.</td>
+                  <td class="nb-topic">Data Layer</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="nb-name"><a href="https://github.com/JAYS92/merton-credit-model/blob/main/tests/test_merton.py" target="_blank" rel="noopener">tests/test_merton.py</a></th>
+                  <td class="nb-desc">21 passing pytest checks covering identities, dual-equation round-trip convergence, de-levering, and scale invariance.</td>
+                  <td class="nb-topic">Validation</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="nb-name"><a href="https://github.com/JAYS92/merton-credit-model/blob/main/notebooks/walkthrough.ipynb" target="_blank" rel="noopener">notebooks/walkthrough.ipynb</a></th>
+                  <td class="nb-desc">Live comparison of MSFT, AAPL, and F with default-tail and nonlinear PD sensitivity charts.</td>
+                  <td class="nb-topic">Walkthrough</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
           <div class="repo-tags">
             <span class="tag tag-accent">Python</span>
@@ -671,6 +696,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=20261226"></script>
 </body>
 </html>

@@ -307,10 +307,48 @@
           <div>
             <h2 class="section-title">Published code &amp; <em>finance notebooks.</em></h2>
             <p class="section-subtitle">
-              Public Jupyter notebooks exploring return calculations, portfolio risk, asset pricing, regression, and simulation in Python.
+              Public Python packages and Jupyter notebooks exploring structural credit risk, return calculations, portfolio risk, asset pricing, regression, and simulation.
             </p>
           </div>
         </div>
+
+        <article class="repo-panel repo-featured">
+          <div class="repo-head">
+            <div>
+              <span class="mono-label">Featured Repository · Python Package</span>
+              <h3>merton-credit-model</h3>
+            </div>
+            <div class="btn-row">
+              <a class="inline-link" href="https://github.com/JAYS92/merton-credit-model/blob/main/notebooks/walkthrough.ipynb" target="_blank" rel="noopener">Walkthrough notebook ↗</a>
+              <a class="inline-link" href="https://github.com/JAYS92/merton-credit-model" target="_blank" rel="noopener">Open repository ↗</a>
+            </div>
+          </div>
+          <p class="repo-summary">
+            Modular implementation of the Merton (1974) structural credit model that infers unobserved firm asset value, asset volatility, distance-to-default, and implied probability of default from market data.
+          </p>
+          <div class="repo-meta-grid">
+            <div class="repo-meta-cell">
+              <span class="mono-label">Architecture</span>
+              <p>Separated into <code>math_core.py</code>, log-space <code>solver.py</code> (<code>scipy.optimize.root</code>), and <code>data.py</code> (KMV default point &amp; 252-day log-return volatility).</p>
+            </div>
+            <div class="repo-meta-cell">
+              <span class="mono-label">Validation</span>
+              <p><strong>21 passing pytest checks</strong> covering BSM identities, dual-equation round-trip convergence, de-levering, unit scale invariance, and input guards.</p>
+            </div>
+            <div class="repo-meta-cell">
+              <span class="mono-label">Live Walkthrough</span>
+              <p>Compares <strong>MSFT</strong>, <strong>AAPL</strong>, and <strong>F</strong> with standardized default-tail and nonlinear PD sensitivity charts using public <code>yfinance</code> data.</p>
+            </div>
+          </div>
+          <div class="repo-tags">
+            <span class="tag tag-accent">Python</span>
+            <span class="tag">SciPy</span>
+            <span class="tag">NumPy / pandas</span>
+            <span class="tag">pytest</span>
+            <span class="tag">Credit Risk</span>
+            <span class="tag">Jupyter</span>
+          </div>
+        </article>
 
         <div class="repo-panel">
           <div class="repo-head">
